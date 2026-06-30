@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amichestetica Beautynails | Beauty & Nails</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2c2c2c;
+            --accent: #f4a261;
+            --accent-light: #fff7ed;
+            --white: #FFFFFF;
+            --light: #f8f6fa;
+            --text: #3a3a3a;
+            --text-muted: #888888;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 8px rgba(44, 44, 44, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        .call-btn {
+            padding: 0.6rem 1.5rem;
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .call-btn:hover {
+            background-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, #fff7ed 0%, #FFFFFF 100%);
+            padding: 4rem 2rem;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            font-weight: 300;
+            margin-bottom: 1rem;
+        }
+
+        .hero-text h1 strong {
+            font-weight: 600;
+            color: var(--accent);
+        }
+
+        .hero-tagline {
+            font-size: 0.95rem;
+            color: var(--accent);
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.15rem;
+            color: var(--accent);
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        /* INFO */
+        .info {
+            padding: 6rem 2rem;
+            background-color: white;
+        }
+
+        .info-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 500;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: white;
+        }
+
+        .whatsapp-bubble {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 60px;
+            height: 60px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 25px rgba(244, 162, 97, 0.4);
+            text-decoration: none;
+            z-index: 50;
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+            .hero-image img {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="https://i.imgur.com/b1rmxJG.png" alt="Amichestetica Beautynails">
+            </div>
+            <div class="header-center">
+                <a href="tel:+393519013318" class="call-btn">Chiama Ora</a>
+            </div>
+            <div class="header-right">
+                <a href="https://www.instagram.com/amichestetica_beautynails/" target="_blank" aria-label="Instagram Amichestetica Beautynails">
+                    <svg width="24"
+                         height="24"
+                         viewBox="0 0 24 24"
+                         xmlns="http://www.w3.org/2000/svg"
+                         role="img">
+                        <!-- Sfondo arrotondato -->
+                        <rect x="1"
+                              y="1"
+                              width="22"
+                              height="22"
+                              rx="6"
+                              fill="#E1306C" />
+                        <!-- Gradiente tipico Instagram -->
+                        <defs>
+                            <linearGradient id="instaGradient" x1="0" y1="0" x2="24" y2="24">
+                                <stop offset="0%" stop-color="#FEDA75" />
+                                <stop offset="25%" stop-color="#FA7E1E" />
+                                <stop offset="50%" stop-color="#D62976" />
+                                <stop offset="75%" stop-color="#962FBF" />
+                                <stop offset="100%" stop-color="#4F5BD5" />
+                            </linearGradient>
+                        </defs>
+                        <rect x="1"
+                              y="1"
+                              width="22"
+                              height="22"
+                              rx="6"
+                              fill="url(#instaGradient)" />
+
+                        <!-- Cornice della fotocamera -->
+                        <rect x="6.5"
+                              y="6.5"
+                              width="11"
+                              height="11"
+                              rx="3"
+                              stroke="white"
+                              stroke-width="1.6"
+                              fill="none" />
+
+                        <!-- Cerchio centrale (obiettivo) -->
+                        <circle cx="12"
+                                cy="12"
+                                r="3"
+                                stroke="white"
+                                stroke-width="1.6"
+                                fill="none" />
+
+                        <!-- Puntino in alto a destra (flash) -->
+                        <circle cx="16"
+                                cy="8"
+                                r="0.9"
+                                fill="white" />
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-tagline">Beauty & Nails</p>
+                <h1><strong>Amichestetica</strong> Beautynails</h1>
+                <p class="hero-subtitle">Bellezza, Cura e Benessere</p>
+                <p>Centro estetico specializzato in trattamenti di bellezza, nail art e cura del corpo a San Vittore Olona.</p>
+                <a href="tel:+393519013318" class="btn btn-primary">Chiama Ora</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://i.imgur.com/ZEGt7HP.png" alt="Amichestetica Beautynails">
+            </div>
+        </div>
+    </section>
+
+    <section class="info">
+        <div class="info-container">
+            <div>
+                <h2>Benvenuto in <strong>Amichestetica Beautynails</strong></h2>
+                <p>Via Giacomo Matteotti 21/A, San Vittore Olona</p>
+                <p>Telefono / WhatsApp: <strong>351 901 3318</strong></p>
+                
+                <p style="margin-top: 2rem;">
+                    <a href="https://www.instagram.com/amichestetica_beautynails/" target="_blank"></a><br>
+                    <a href="https://www.instagram.com/federica._.mineo/" target="_blank"></a><br>
+                    <a href="https://www.instagram.com/__gia90da__/" target="_blank"></a>
+                </p>
+            </div>
+            <div>
+                <a href="https://wa.me/393519013318?text=Ciao%20Amichestetica%20Beautynails%2C%20vorrei%20prenotare" class="btn btn-primary">Scrivi su WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/393519013318?text=Ciao%20Amichestetica%20Beautynails" class="whatsapp-bubble" title="WhatsApp">
+        💬
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Amichestetica Beautynails. Tutti i diritti riservati. | Via Giacomo Matteotti 21/A, San Vittore Olona</p>
+    </footer>
+
+</body>
+</html>
